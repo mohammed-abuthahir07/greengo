@@ -1,0 +1,27 @@
+<?php
+/**
+ * Hostinger overrides — copy this file to config.local.php
+ *
+ * In hPanel → Databases you will see something like:
+ *   Database: u123456789_greenloop
+ *   Username: u123456789_green
+ *   Password: (the one you set)
+ *   Host:     localhost
+ *
+ * Site URL after upload: https://zayithtech.com/demo/greengo/public/
+ */
+return [
+    'app' => [
+        'env' => 'production',
+        'url' => 'auto', // detects /demo/greengo/public
+        'debug' => true, // set false after the site works
+    ],
+    'db' => [
+        'host' => 'localhost',
+        'port' => '3307',
+        'name' => 'u123456789_greenloop', // full Hostinger DB name
+        'user' => 'u123456789_green',     // full Hostinger DB user
+        'pass' => 'your-password-here',
+        'charset' => 'utf8mb4',
+    ],
+];

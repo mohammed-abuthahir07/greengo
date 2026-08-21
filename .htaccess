@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# Keep real files under /public as-is
+RewriteRule ^public(/|$) - [L]
+
+# Everything else goes through the public front controller (internal rewrite)
+RewriteRule ^(.*)$ public/$1 [L]
